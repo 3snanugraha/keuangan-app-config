@@ -1,0 +1,6 @@
+{
+  "bannerAdEnabled": true,
+  "bannerAdUnitId": "ca-app-pub-3940256099942544/6300978111",
+  "bannerPosition": "home_bottom",
+  "note": "Ganti bannerAdUnitId dengan unit Banner asli dari AdMob sebelum rilis; unit di atas = unit TEST Google."
+}
