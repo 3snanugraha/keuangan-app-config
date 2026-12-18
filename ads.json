@@ -1,6 +1,6 @@
 {
   "bannerAdEnabled": true,
-  "bannerAdUnitId": "ca-app-pub-3940256099942544/6300978111",
+  "bannerAdUnitId": "ca-app-pub-2147056952925982/2283765986",
   "bannerPosition": "home_bottom",
-  "note": "Ganti bannerAdUnitId dengan unit Banner asli dari AdMob sebelum rilis; unit di atas = unit TEST Google."
+  "note": "Unit banner produksi asli (dari SPEC). Toggle bannerAdEnabled kapan saja."
 }
