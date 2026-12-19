@@ -1,5 +1,5 @@
 {
-  "bannerAdEnabled": true,
+  "bannerAdEnabled": false,
   "bannerAdUnitId": "ca-app-pub-2147056952925982/2283765986",
   "bannerPosition": "home_bottom",
   "forceTestAds": false,
