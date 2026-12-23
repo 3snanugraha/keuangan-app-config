@@ -2,6 +2,6 @@
   "bannerAdEnabled": true,
   "bannerAdUnitId": "ca-app-pub-2147056952925982/2283765986",
   "bannerPosition": "home_bottom",
-  "forceTestAds": false,
+  "forceTestAds": true,
   "note": "forceTestAds=false = iklan ASLI (default). true = paksa unit TEST sementara akun AdMob dibatasi."
 }
